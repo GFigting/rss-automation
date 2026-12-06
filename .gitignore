@@ -1,0 +1,5 @@
+# 本地运行产物与增量状态
+output/
+automation/state/
+__pycache__/
+*.pyc

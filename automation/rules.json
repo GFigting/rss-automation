@@ -1,0 +1,6 @@
+{
+  "产品发布": ["launch", "launches", "launched", "released", "introducing", "unveils", "announces", "open source", "open-source", "show hn", "上线", "发布", "推出", "公测", "开源", "新功能"],
+  "定价变化": ["pricing", "price increase", "price cut", "new pricing", "free tier", "pricing plans", "涨价", "降价", "定价", "收费调整", "免费额度", "套餐调整"],
+  "融资": ["funding", "series a", "series b", "series c", "series d", "seed round", "funding round", "raises $", "raised $", "融资", "获投", "领投", "估值"],
+  "收购": ["merger", "acquisition", "acquires", "acquired", "buyout", "收购", "并购", "合并"]
+}
